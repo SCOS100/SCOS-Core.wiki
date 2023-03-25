@@ -1,4 +1,4 @@
-# Welcome to the SCOS-Core wiki!
+# Start Here
 ## What is this?
 This is the offical SCOS Core wiki! Here you can find out how to create you're own apps with it.
 
