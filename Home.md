@@ -9,15 +9,14 @@ The config.ini file is the configuration of SCOS Core, being used as resources f
 
 To configurate it, please read carefully this guide:
 
-``
+`
 [Main]
 username= example
 realname= example example
 ...
-***
 [Data]
 ...
-``
+`
 
 Here, the main section, contains all, as it says, the main data.
 The data section however stores the data for apps and games and should **not** be modified unless an app is asking to put something into it.
