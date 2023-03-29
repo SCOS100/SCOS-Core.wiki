@@ -9,7 +9,7 @@ The config.ini file is the configuration of SCOS Core, being used as resources f
 
 To configurate it, please read carefully this guide:
 
-```
+```ini
 [Main]
 username= example
 realname= example example
