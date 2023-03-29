@@ -1,0 +1,1 @@
+This is SCOS Core wiki :)
