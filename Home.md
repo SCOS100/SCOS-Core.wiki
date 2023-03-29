@@ -4,7 +4,7 @@ This is the offical SCOS Core wiki! Here you can find out how to create you're o
 
 ## How to install
 First, download the zip placed in the release menu, then extract it and, if you like, edit the config.ini file in the root of the zip.
-### Config.ini configuration `Optional`
+### `Optional` Config.ini configuration 
 The config.ini file is the configuration of SCOS Core, being used as resources for games or apps that require a username and other things.
 
 To configurate it, please read carefully this guide:
