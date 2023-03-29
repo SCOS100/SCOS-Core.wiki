@@ -1,1 +1,1 @@
-This is SCOS Core wiki :)
+This is the SCOS Core wiki :)
