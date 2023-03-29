@@ -11,11 +11,9 @@ To configurate it, please read carefully this guide:
 
 ```ini
 [Main]
-username= example
-realname= example example
-...
+username= "example"
+realname= "example example"
 [Data]
-...
 ```
 
 Here, the main section, contains all, as it says, the main data.
