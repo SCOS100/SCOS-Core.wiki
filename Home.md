@@ -14,6 +14,7 @@ To configurate it, please read carefully this guide:
 username= example
 realname= example example
 ...
+***
 [Data]
 ...
 ``
